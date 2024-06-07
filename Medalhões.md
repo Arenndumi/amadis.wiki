@@ -1,0 +1,1 @@
+O medalhão é um aparato que permite o [[vínculo]] e a [[projeção]] de um Amadis no nosso mundo.
