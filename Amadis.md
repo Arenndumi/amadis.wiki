@@ -1,0 +1,1 @@
+Amadis são animais que vivem em uma dimensão paralela e que muitas vezes acabam parando nessa dimensão por motivos desconhecidos.
