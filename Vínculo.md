@@ -1,4 +1,4 @@
-O vinculo é ligação entre um medalhão e um Amadis
+O vinculo é ligação entre um medalhão e um [[Amadis]]
 
 ### Força do vínculo:
 A força do vínculo não só reflete na dificuldade do vínculo ser rompido como na velocidade que a projeção e o Amadis influenciam um ao outro
