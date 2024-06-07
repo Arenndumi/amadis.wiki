@@ -1,0 +1,1 @@
+Processo de transformação que um [[Amadis]] ou uma [[projeção]] sofrem ao ocorrer uma mudança benigna na contraparte.
