@@ -5,7 +5,7 @@ Associação Amadis
 
 ## Ativistas
 * Liga da amizade: luta para que apenas sejam feitos vínculos por amizade
-* Anti-treinadores: luta para que seja extinto todos os vínculo com amadis
+* Anti-treinadores: luta para que seja extinto todos os vínculo com Amadis
 * Anti-combates: luta para que os combates entre treinadores sejam proibidos
 
 
