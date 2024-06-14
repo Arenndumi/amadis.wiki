@@ -9,12 +9,13 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * fogorro. Tipo: fogo
 * gatasma. Tipo: ghost
 * pinpiu. Tipo: aéreo
+* menaco. Tipo: mental
+
 
 * Anura. Tipo: planta
 * ofidio. Tipo: veneno
 * Peixe. Tipo: água
 * Mustelideo. Tipo: elétrico
-* Macaco com cauda. Tipo: mental
 * Macaco sem cauda. Tipo: lutador
 * Morcego. Tipo: sonoro
 * Lagarto. Tipo: dragon 
