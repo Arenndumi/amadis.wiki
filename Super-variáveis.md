@@ -11,7 +11,7 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * pinpiu. Tipo: aéreo
 * menaco. Tipo: mental
 
-
+==
 * Anura. Tipo: planta
 * ofidio. Tipo: veneno
 * Peixe. Tipo: água
