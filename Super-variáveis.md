@@ -1,4 +1,4 @@
-São Amadis que podem se metamorfoserar em vários Amadis diferentes
+São Amadis que podem se metamorfosear em vários Amadis diferentes
 
 
 ### Lista de super variáveis conhecidos
