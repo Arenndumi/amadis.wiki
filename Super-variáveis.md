@@ -14,8 +14,8 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * ofidio. Tipo: veneno
 * Peixe. Tipo: água
 * Mustelideo. Tipo: elétrico
-* Macaco. Tipo: mental
-* Macaco. Tipo: lutador
+* Macaco com cauda. Tipo: mental
+* Macaco sem cauda. Tipo: lutador
 * Morcego. Tipo: sonoro
 * Lagarto. Tipo: dragon 
 * Rodentia. Tipo: dark
