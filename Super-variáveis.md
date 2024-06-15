@@ -6,7 +6,7 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * Alpakin. Tipo: gelo
 * Larouro. Tipo: metal
 * Laroleta. Tipo: luz
-* fogorro. Tipo: fogo
+* fogrinho. Tipo: fogo
 * gatasma. Tipo: ghost
 * pinpiu. Tipo: aéreo
 * menaco. Tipo: mental
