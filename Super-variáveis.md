@@ -11,7 +11,7 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * pinpiu. Tipo: aéreo
 * menaco. Tipo: mental
 * vegrino. Tipo: planta
-* cobrin. Tipo: veneno
+* cobrin. Tipo: terra
 * Lagartin. Tipo: dragon 
 * Rodendin. Tipo: dark
 * Mustelin. Tipo: elétrico
@@ -20,5 +20,5 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * Peixe. Tipo: água
 * Macaco sem cauda. Tipo: lutador
 * Morcego. Tipo: sonoro
-* Arranha. Tipo: terra
+* Arranha. Tipo: veneno
 * Escorpião. Tipo: pedra
