@@ -12,15 +12,12 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * menaco. Tipo: mental
 * vegrino. Tipo: planta
 * cobrin. Tipo: veneno
-
+* Lagartin. Tipo: dragon 
 ==
-
-
 * Peixe. Tipo: água
 * Mustelideo. Tipo: elétrico
 * Macaco sem cauda. Tipo: lutador
 * Morcego. Tipo: sonoro
-* Lagarto. Tipo: dragon 
 * Rodentia. Tipo: dark
 * Arranha. Tipo: terra
 * Escorpião. Tipo: pedra
