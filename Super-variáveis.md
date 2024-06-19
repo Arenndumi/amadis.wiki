@@ -15,9 +15,9 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * Lagartin. Tipo: dragon 
 * Rodendin. Tipo: dark
 * Mustelin. Tipo: elétrico
+* Peixin. Tipo: água
 
 ==
-* Peixe. Tipo: água
 * Macaco sem cauda. Tipo: lutador
 * Morcego. Tipo: sonoro
 * Arranha. Tipo: veneno
