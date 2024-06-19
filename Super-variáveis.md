@@ -10,10 +10,12 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * gatasma. Tipo: ghost
 * pinpiu. Tipo: aéreo
 * menaco. Tipo: mental
+* vegrino. Tipo: planta
+* cobrin. Tipo: veneno
 
 ==
-* Anura. Tipo: planta
-* ofidio. Tipo: veneno
+
+
 * Peixe. Tipo: água
 * Mustelideo. Tipo: elétrico
 * Macaco sem cauda. Tipo: lutador
