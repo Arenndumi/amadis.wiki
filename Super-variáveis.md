@@ -13,6 +13,8 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * vegrino. Tipo: planta
 * cobrin. Tipo: veneno
 * Lagartin. Tipo: dragon 
+
+
 ==
 * Peixe. Tipo: água
 * Mustelideo. Tipo: elétrico
