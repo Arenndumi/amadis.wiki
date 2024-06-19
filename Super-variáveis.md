@@ -13,6 +13,7 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * vegrino. Tipo: planta
 * cobrin. Tipo: veneno
 * Lagartin. Tipo: dragon 
+* Rodendin. Tipo: dark
 
 
 ==
@@ -20,6 +21,5 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * Mustelideo. Tipo: elétrico
 * Macaco sem cauda. Tipo: lutador
 * Morcego. Tipo: sonoro
-* Rodentia. Tipo: dark
 * Arranha. Tipo: terra
 * Escorpião. Tipo: pedra
