@@ -17,9 +17,7 @@ São Amadis que podem se metamorfosear em vários Amadis diferentes
 * Mustelin. Tipo: elétrico
 * Peixin. Tipo: água
 * Arranhin. Tipo: veneno
-
-==
-* Macaco sem cauda. Tipo: lutador
-* Morcego. Tipo: sonoro
-
-* Escorpião. Tipo: pedra
+* Unicornin. Tipo: místico
+* Gorilin. Tipo: lutador
+* Morceguin. Tipo: sonoro
+* Cabrin. Tipo: pedra
