@@ -5,3 +5,5 @@
 * refinar recursos
 * encontrar recursos
 * construir medalhão
+* Cozinheiro
+* Treinador de ataques
